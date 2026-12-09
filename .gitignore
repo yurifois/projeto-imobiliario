@@ -1,0 +1,6 @@
+/dist/
+/.vercel/
+/node_modules/
+/Casa-Limiar.html
+.env
+.env.*

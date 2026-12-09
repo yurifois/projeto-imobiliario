@@ -1,0 +1,12 @@
+{
+  "name": "casa-limiar",
+  "version": "5.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Casa Limiar em dois pavimentos com garagem, terraço, tour 3D e galeria.",
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node --check app.js && node --check scene.js && node --check glass.js && node --check model.js && node --check explore.js && node --check walk.js && node --check publicar.mjs",
+    "build": "node publicar.mjs"
+  }
+}

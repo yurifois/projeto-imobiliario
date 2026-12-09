@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+ <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="theme-color" content="#f3f2ed">
+ <meta name="description" content="Casa Limiar. Uma experiência de arquitetura que acompanha a mesma casa, da primeira linha ao acabamento final.">
+ <title>Casa Limiar — Da primeira linha à vida</title>
+ <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+ <link rel="preload" href="assets/fonts/Manrope.ttf" as="font" type="font/ttf" crossorigin>
+ <link rel="stylesheet" href="styles.css">
+ <link rel="stylesheet" href="revisao02.css">
+</head>
+<body>
+ <a class="skip" href="#jornada">Ir para a transformação</a>
+ <header class="header"><a class="brand" href="#casa-pronta" aria-label="Casa Limiar, início"><svg viewBox="0 0 35 35" aria-hidden="true"><path d="M4 30V5h26M11 30V12h19M18 30V19h12"/></svg><span>LIMIAR<small>ARQUITETURA EM TRANSFORMAÇÃO</small></span></a>
+ <nav aria-label="Navegação principal"><a href="#casa-pronta">A casa pronta</a><a href="#jornada">A construção</a><a href="#planta">A planta</a><a href="#tour">Tour digital</a><a href="#galeria">Galeria</a></nav>
+ <a class="nav-cta glass" href="#jornada">Entre no projeto <span class="cross" aria-hidden="true">+</span></a></header>
+ <main>
+ <section class="showcase" id="casa-pronta" aria-labelledby="hero-title">
+  <div class="showcase-copy" id="inicio"><span class="eyebrow">CASA LIMIAR / A OBRA CONCLUÍDA</span><h1 id="hero-title" class="reveal-text">Da primeira<br>linha <em>à vida.</em></h1><p id="showcase-instruction">Veja a proposta de acabamento. Escolha Explorar 360° para girar a casa e descobrir todos os seus lados.</p><div class="project-caption">2 pavimentos · 4 quartos · 1 vaga</div></div>
+  <div class="showcase-render" id="showcase-render"><img src="assets/limiar-fachada.jpg" width="1672" height="941" alt="Casa Limiar com dois pavimentos, garagem lateral, pátio e jardim no terraço" fetchpriority="high"><div class="render-shade"></div></div><div class="showcase-view view" hidden id="journey-view" role="group" tabindex="0" aria-label="Casa Limiar pronta em 3D. Arraste horizontalmente ou use as setas esquerda e direita para girar 360 graus."><div class="fallback"><img src="assets/planta.svg" alt="Planta da Casa Limiar"></div></div>
+  <div class="showcase-controls" id="showcase-model-controls" hidden><div class="orbit-tools"><span>ARRASTE PARA GIRAR 360°</span><div><button data-orbit-view="showcase" data-orbit="front">Frente</button><button data-orbit-view="showcase" data-orbit="back">Fundos</button><button data-orbit-view="showcase" data-orbit="reset">Restaurar vista</button></div></div><div class="view-controls glass"><button id="showcase-roof">Ver suíte de cima</button><span></span><button id="showcase-light" aria-pressed="false">Luz de entardecer</button></div></div>
+  <div class="showcase-mode" role="group" aria-label="Escolher visualização da casa pronta"><button data-showcase-mode="render" aria-pressed="true">Imagem realista</button><button data-showcase-mode="model" aria-pressed="false">Explorar 360°</button></div><span class="render-credit" id="render-credit">VISUALIZAÇÃO CONCEITUAL GERADA POR IA · MESMO PARTIDO ARQUITETÔNICO</span>
+ </section>
+
+
+ <section class="journey opening-journey" id="jornada" aria-labelledby="showcase-title">
+  <div class="journey-sticky opening-sticky">
+   <div class="hero-top"><span class="eyebrow">UM ESTUDO SOBRE HABITAR</span><span class="progress-label">ETAPA <b id="step-number">01</b> / 07</span></div>
+   <div class="opening-copy"><h2 id="showcase-title">A mesma casa.<br><em>De todos os ângulos.</em></h2><div class="opening-stage"><span class="stage-tag" id="stage-tag">Planta baixa</span><h2 class="sr-only" id="stage-title">Toda casa começa com uma intenção.</h2><p id="stage-description">Uma implantação em L abraça o pátio. Os ambientes se organizam em torno da luz, da água e do encontro.</p><span class="stage-detail" id="stage-detail">IMPLANTAÇÃO · 142 m²</span></div><span class="opening-scroll" id="opening-scroll"><span class="scroll-symbol" aria-hidden="true"></span>Role para construir</span></div>
+   <div class="opening-view view" id="hero-view" role="group" tabindex="0" aria-label="Construção da Casa Limiar em sete etapas. Role para construir; ao concluir, arraste ou use as setas para girar."><div class="fallback"><img src="assets/planta.svg" alt="Planta conceitual da Casa Limiar"></div></div>
+   <div class="build-mode" role="group" aria-label="Visualização das etapas da construção">
+    <button type="button" data-build-mode="model" aria-pressed="true">Maquete 3D</button>
+    <button type="button" data-build-mode="photo" aria-pressed="false">Imagem realista</button>
+   </div>
+   <figure class="build-photo" id="build-photo" hidden>
+    <img id="build-photo-image" alt="" width="1672" height="941">
+    <figcaption id="build-photo-caption"></figcaption>
+   </figure>
+   <template id="build-images">
+    <img src="assets/obra-locacao.jpg" alt="Terreno demarcado com linhas e estacas no perímetro da Casa Limiar">
+    <img src="assets/obra-fundacao.jpg" alt="Fundações e base de concreto definem o perímetro da casa em L">
+    <img src="assets/obra-estrutura.jpg" alt="Esqueleto de pilares e vigas no terreno em obras">
+    <img src="assets/obra-paredes.jpg" alt="Paredes e vãos do térreo, antes da instalação das esquadrias">
+    <img src="assets/obra-superior.jpg" alt="Pavimento superior em concreto, com o hall da escada coberto">
+    <img src="assets/obra-acabamento.jpg" alt="Fachada com esquadrias e revestimentos, na fase de acabamentos">
+    <img src="assets/limiar-fachada.jpg" alt="Casa Limiar concluída, com o hall coberto, terraço e garagem">
+   </template>
+   <div class="opening-controls"><div class="orbit-tools" id="construction-orbit" hidden><span>ARRASTE PARA GIRAR 360°</span><div><button data-orbit-view="construction" data-orbit="front">Frente</button><button data-orbit-view="construction" data-orbit="back">Fundos</button><button data-orbit-view="construction" data-orbit="reset">Restaurar vista</button></div></div><div class="view-controls glass"><button id="roof-toggle">Ver suíte de cima</button><span></span><button id="light-toggle" aria-pressed="false">Luz de entardecer</button></div></div>
+   <div class="stage-nav"><div class="rail" aria-hidden="true"><div id="rail-fill"></div></div><div class="stage-buttons" role="group" aria-label="Escolher uma etapa da construção"><button data-stage="0" aria-current="step"><span>01</span>Planta</button><button data-stage="1"><span>02</span>Fundação</button><button data-stage="2"><span>03</span>Estrutura</button><button data-stage="3"><span>04</span>Paredes</button><button data-stage="4"><span>05</span>Superior</button><button data-stage="5"><span>06</span>Materiais</button><button data-stage="6"><span>07</span>Casa pronta</button></div></div>
+   <span class="journey-hint" id="journey-hint">A rolagem constrói. Voltar também faz parte.</span>
+  </div>
+ </section>
+ <section class="intro" aria-labelledby="intro-title"><p class="eyebrow reveal">O MESMO PROJETO. DO COMEÇO AO FIM.</p><h2 class="reveal" id="intro-title">O desenho não desaparece.<br><em>Ele se transforma em casa.</em></h2><p class="intro-note reveal">Cada parede nasceu da mesma planta. Agora explore o resultado completo, da fachada ao jardim.</p></section>
+ <section class="plan-section revised-plans" id="planta" aria-labelledby="plan-heading">
+  <div class="plan-copy"><h2 id="plan-heading">Dois pavimentos.</h2><p>No térreo, a ala íntima e a sala se organizam em torno do pátio. A garagem fica na lateral. Em cima, a suíte de casal tem closet e banheiro com hidromassagem. O terraço ocupa a maior parte do pavimento.</p>
+   <dl class="project-data"><div><dt>Térreo</dt><dd>3 quartos e garagem</dd></div><div><dt>Pavimento superior</dt><dd>Suíte com closet e hidro</dd></div></dl>
+   <div class="plan-buttons" role="group" aria-label="Escolher planta"><button type="button" data-plan="ground" aria-pressed="true">Térreo</button><button type="button" data-plan="upper" aria-pressed="false">Pavimento superior</button></div>
+  </div>
+  <figure class="plan-sheet" id="plan-ground"><img src="assets/planta.svg" alt="Planta do térreo com três quartos, área social, garagem, escada e pátio"><figcaption>TÉRREO <a href="assets/planta.svg" download="Casa-Limiar-planta.svg">Baixar planta</a></figcaption></figure>
+  <figure class="plan-sheet" id="plan-upper" hidden><img src="assets/planta-superior.svg" alt="Planta superior com suíte de casal, closet, banheiro com hidro e terraço em L com jardineiras"><figcaption>PAVIMENTO SUPERIOR <a href="assets/planta-superior.svg" download="Casa-Limiar-planta-superior.svg">Baixar planta</a></figcaption></figure>
+ </section>
+ <section class="tour-section" id="tour" aria-labelledby="tour-title">
+  <header class="tour-heading"><h2 id="tour-title">Tour pela casa</h2><p>Caminhe pelo exterior e pelos dois pavimentos. Use WASD ou os botões na tela. Arraste para olhar ao redor.</p></header>
+  <div class="tour-layout">
+   <div class="tour-viewport">
+    <div id="tour-view" class="view" role="group" tabindex="0" aria-label="Vista do tour 3D. Use WASD para caminhar, setas para caminhar e girar, ou arraste para olhar." hidden></div>
+    <div class="tour-cover" id="tour-cover"><img src="assets/limiar-patio.jpg" alt="" loading="lazy"><button id="tour-start" type="button">Iniciar tour 3D</button></div>
+   <div class="walk-panel" id="walk-panel" hidden aria-label="Controles de caminhada e giro">
+    <div class="walk-direction" role="group" aria-label="Caminhar">
+     <button type="button" data-walk="forward" aria-label="Andar para frente">↑</button>
+     <button type="button" data-walk="left" aria-label="Andar para a esquerda">←</button>
+     <button type="button" data-walk="back" aria-label="Andar para trás">↓</button>
+     <button type="button" data-walk="right" aria-label="Andar para a direita">→</button>
+    </div>
+    <div class="walk-turn" role="group" aria-label="Girar">
+     <button type="button" data-walk="turnLeft" aria-label="Girar para a esquerda">↶</button>
+     <button type="button" data-walk="turnRight" aria-label="Girar para a direita">↷</button>
+    </div>
+   </div>
+   </div>
+   <div class="tour-controls">
+    <div class="tour-zones" role="group" aria-label="Área do tour"><button type="button" data-tour-zone="outside" aria-pressed="true">Exterior</button><button type="button" data-tour-zone="ground" aria-pressed="false">Térreo</button><button type="button" data-tour-zone="upper" aria-pressed="false">Pavimento superior</button></div>
+    <h3 id="tour-stop-name" aria-live="polite">Chegada</h3>
+    <div class="tour-stops" id="tour-stops" role="group" aria-label="Pontos de visita"></div>
+    <div class="tour-nav"><button type="button" id="tour-prev">Anterior</button><button type="button" id="tour-next">Próximo</button></div>
+    <p id="tour-feedback" role="status"></p>
+   </div>
+  </div>
+ </section>
+ <section class="gallery-section" id="galeria" aria-labelledby="gallery-title">
+  <div class="gallery-heading"><div><h2 id="gallery-title">Galeria da casa</h2><p>Arraste a faixa ou selecione uma imagem para ampliar.</p></div><div class="gallery-controls"><button type="button" id="gallery-play">Pausar</button><button type="button" id="gallery-prev" aria-label="Cards anteriores">←</button><button type="button" id="gallery-next" aria-label="Próximos cards">→</button></div></div>
+  <div class="gallery-track" id="gallery-track" aria-label="Cinco imagens conceituais da Casa Limiar">
+   <button type="button" class="gallery-card" aria-haspopup="dialog"><img src="assets/limiar-fachada.jpg" alt="Vista da casa com a ala superior recuada, o terraço, o pátio e a garagem à direita" loading="lazy" draggable="false"><span>Fachada</span></button>
+   <button type="button" class="gallery-card" aria-haspopup="dialog"><img src="assets/limiar-terraco.jpg" alt="Terraço superior com sala externa e plantas pendentes na jardineira do parapeito" loading="lazy" draggable="false"><span>Terraço e jardim suspenso</span></button>
+   <button type="button" class="gallery-card" aria-haspopup="dialog"><img src="assets/limiar-estar.jpg" alt="Sala do térreo com vista para o pátio e o espelho d’água" loading="lazy" draggable="false"><span>Estar e jantar</span></button>
+   <button type="button" class="gallery-card" aria-haspopup="dialog"><img src="assets/limiar-suite.jpg" alt="Suíte de casal com cama, closet aberto e vista para o terraço" loading="lazy" draggable="false"><span>Suíte de casal</span></button>
+   <button type="button" class="gallery-card" aria-haspopup="dialog"><img src="assets/limiar-banheiro.jpg" alt="Banheiro da suíte, com hidromassagem, bancada e box de vidro" loading="lazy" draggable="false"><span>Banheiro com hidro</span></button>
+  </div><p class="gallery-credit">Perspectivas conceituais geradas por IA.</p>
+  <dialog class="gallery-dialog" id="gallery-dialog" aria-labelledby="gallery-caption">
+   <div class="gallery-dialog-bar"><p id="gallery-caption"></p><button id="gallery-close" type="button" aria-label="Fechar imagem">×</button></div>
+   <img id="gallery-image" alt="">
+   <div class="gallery-dialog-controls"><button type="button" id="image-prev" aria-label="Imagem anterior">←</button><span id="gallery-count" aria-live="polite"></span><button type="button" id="image-next" aria-label="Próxima imagem">→</button></div>
+  </dialog>
+ </section>
+ <section class="materials" id="materia" aria-labelledby="material-heading"><div class="material-top"><span class="eyebrow reveal">ONDE A IDEIA GANHA TEXTURA</span><span class="eyebrow">PALETA DE MATERIAIS</span></div><h2 class="reveal" id="material-heading">A beleza está<br><em>no que se sente.</em></h2><div class="material-layout"><div class="material-swatch" id="material-swatch" data-material="concreto"><span class="swatch-cross" aria-hidden="true">+</span><span class="swatch-caption" id="swatch-caption">MINERAL / POROSO / ATEMPORAL</span></div><div class="material-info"><div class="material-tabs" role="tablist" aria-label="Explorar os materiais"><button id="tab-concreto" role="tab" aria-selected="true" aria-controls="material-panel" data-material="concreto">Concreto</button><button id="tab-madeira" role="tab" aria-selected="false" aria-controls="material-panel" data-material="madeira" tabindex="-1">Madeira</button><button id="tab-vidro" role="tab" aria-selected="false" aria-controls="material-panel" data-material="vidro" tabindex="-1">Vidro</button><button id="tab-agua" role="tab" aria-selected="false" aria-controls="material-panel" data-material="agua" tabindex="-1">Água</button></div><div id="material-panel" role="tabpanel" aria-labelledby="tab-concreto"><span class="eyebrow" id="material-kicker">O QUE PERMANECE</span><h3 id="material-title">Concreto aparente.</h3><p id="material-text">A expressão honesta da estrutura. Superfícies minerais dão unidade aos planos e deixam a luz desenhar suas próprias texturas.</p></div><p class="material-footnote">Uma paleta contida.<br>Uma arquitetura que respira.</p></div></div></section>
+
+ <section class="closing" aria-labelledby="closing-title"><span class="eyebrow reveal">DA IDEIA AO HABITAR</span><h2 id="closing-title" class="reveal">O fim da obra.<br><em>O começo da vida.</em></h2><p class="reveal">Volte à primeira linha.<br>Veja a mesma casa com outros olhos.</p><a class="closing-button glass" href="#jornada">Reviver a transformação <span aria-hidden="true">+</span></a><div class="closing-line" aria-hidden="true"></div></section>
+ </main>
+ <footer><a class="footer-brand" href="#casa-pronta">LIMIAR</a><p>Estudo arquitetônico conceitual e experiência digital autoral.<br>Não constitui projeto executivo nem documentação para construção.</p><span>DA PRIMEIRA LINHA À VIDA.</span></footer>
+ <noscript><div class="noscript">Ative o JavaScript para explorar a transformação 3D. A planta e o conteúdo continuam disponíveis nesta página.</div></noscript>
+ <script type="module" src="app.js"></script>
+</body></html>
