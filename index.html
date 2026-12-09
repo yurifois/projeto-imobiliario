@@ -18,9 +18,29 @@
  <main>
  <section class="showcase" id="casa-pronta" aria-labelledby="hero-title">
   <div class="showcase-copy" id="inicio"><span class="eyebrow">CASA LIMIAR / A OBRA CONCLUÍDA</span><h1 id="hero-title" class="reveal-text">Da primeira<br>linha <em>à vida.</em></h1><p id="showcase-instruction">Veja a proposta de acabamento. Escolha Explorar 360° para girar a casa e descobrir todos os seus lados.</p><div class="project-caption">2 pavimentos · 4 quartos · 1 vaga</div></div>
-  <div class="showcase-render" id="showcase-render"><img src="assets/limiar-fachada.jpg" width="1672" height="941" alt="Casa Limiar com dois pavimentos, garagem lateral, pátio e jardim no terraço" fetchpriority="high"><div class="render-shade"></div></div><div class="showcase-view view" hidden id="journey-view" role="group" tabindex="0" aria-label="Casa Limiar pronta em 3D. Arraste horizontalmente ou use as setas esquerda e direita para girar 360 graus."><div class="fallback"><img src="assets/planta.svg" alt="Planta da Casa Limiar"></div></div>
-  <div class="showcase-controls" id="showcase-model-controls" hidden><div class="orbit-tools"><span>ARRASTE PARA GIRAR 360°</span><div><button data-orbit-view="showcase" data-orbit="front">Frente</button><button data-orbit-view="showcase" data-orbit="back">Fundos</button><button data-orbit-view="showcase" data-orbit="reset">Restaurar vista</button></div></div><div class="view-controls glass"><button id="showcase-roof">Ver suíte de cima</button><span></span><button id="showcase-light" aria-pressed="false">Luz de entardecer</button></div></div>
-  <div class="showcase-mode" role="group" aria-label="Escolher visualização da casa pronta"><button data-showcase-mode="render" aria-pressed="true">Imagem realista</button><button data-showcase-mode="model" aria-pressed="false">Explorar 360°</button></div><span class="render-credit" id="render-credit">VISUALIZAÇÃO CONCEITUAL GERADA POR IA · MESMO PARTIDO ARQUITETÔNICO</span>
+  <div class="showcase-render" id="showcase-render"><img src="assets/limiar-fachada.jpg" width="1672" height="941" alt="Casa Limiar com dois pavimentos, garagem lateral, pátio e jardim no terraço" fetchpriority="high"><div class="render-shade"></div></div>
+  <div class="showcase-mode" role="group" aria-label="Escolher visualização da casa pronta"><button type="button" data-showcase-mode="render" aria-pressed="true">Imagem realista</button><button type="button" data-showcase-mode="model" aria-pressed="false" aria-controls="showcase-model">Explorar 360°</button></div>
+  <span class="render-credit" id="render-credit">VISUALIZAÇÃO CONCEITUAL GERADA POR IA · MESMO PARTIDO ARQUITETÔNICO</span>
+  <div class="showcase-model" id="showcase-model" hidden>
+   <div class="floor-views" role="group" aria-label="Escolher pavimento">
+    <button type="button" data-floor-view="house" aria-pressed="true" aria-controls="journey-view">Casa inteira</button>
+    <button type="button" data-floor-view="ground" aria-pressed="false" aria-controls="journey-view">Térreo</button>
+    <button type="button" data-floor-view="upper" aria-pressed="false" aria-controls="journey-view">Pavimento superior</button>
+   </div>
+   <div class="showcase-view view" id="journey-view" role="group" tabindex="0" aria-label="Modelo 3D da Casa Limiar" aria-describedby="showcase-gestures">
+    <div class="fallback"><img src="assets/planta.svg" alt="Planta da Casa Limiar"></div>
+    <div class="orbit-surface" aria-hidden="true"></div>
+   </div>
+   <div class="orbit-toolbar" role="group" aria-label="Controles do modelo 3D">
+    <button type="button" data-orbit-view="showcase" data-zoom="out" aria-label="Diminuir zoom">−</button>
+    <button type="button" data-orbit-view="showcase" data-zoom="in" aria-label="Aumentar zoom">+</button>
+    <button type="button" data-orbit-view="showcase" data-orbit="front">Frente</button>
+    <button type="button" data-orbit-view="showcase" data-orbit="back">Fundos</button>
+    <button type="button" data-orbit-view="showcase" data-orbit="reset">Restaurar vista</button>
+    <button type="button" id="showcase-light" aria-pressed="false">Luz de entardecer</button>
+   </div>
+   <p class="orbit-help" id="showcase-gestures"><span>No celular, arraste dentro do quadro para girar e faça pinça com dois dedos para dar zoom.</span><span>No computador, arraste com o mouse e use a roda para dar zoom. Com o quadro em foco, use as setas e as teclas + e −. Os botões + e − funcionam nos dois.</span></p>
+  </div>
  </section>
 
 
@@ -28,7 +48,11 @@
   <div class="journey-sticky opening-sticky">
    <div class="hero-top"><span class="eyebrow">UM ESTUDO SOBRE HABITAR</span><span class="progress-label">ETAPA <b id="step-number">01</b> / 07</span></div>
    <div class="opening-copy"><h2 id="showcase-title">A mesma casa.<br><em>De todos os ângulos.</em></h2><div class="opening-stage"><span class="stage-tag" id="stage-tag">Planta baixa</span><h2 class="sr-only" id="stage-title">Toda casa começa com uma intenção.</h2><p id="stage-description">Uma implantação em L abraça o pátio. Os ambientes se organizam em torno da luz, da água e do encontro.</p><span class="stage-detail" id="stage-detail">IMPLANTAÇÃO · 142 m²</span></div><span class="opening-scroll" id="opening-scroll"><span class="scroll-symbol" aria-hidden="true"></span>Role para construir</span></div>
-   <div class="opening-view view" id="hero-view" role="group" tabindex="0" aria-label="Construção da Casa Limiar em sete etapas. Role para construir; ao concluir, arraste ou use as setas para girar."><div class="fallback"><img src="assets/planta.svg" alt="Planta conceitual da Casa Limiar"></div></div>
+   <div class="opening-view view" id="hero-view" role="group" tabindex="-1" aria-label="Construção da Casa Limiar em sete etapas">
+    <div class="fallback"><img src="assets/planta.svg" alt="Planta conceitual da Casa Limiar"></div>
+    <div class="orbit-surface" aria-hidden="true"><span>↔ Girar a maquete</span></div>
+    <span class="orbit-scroll-side" aria-hidden="true">↕ Rolar a página</span>
+   </div>
    <div class="build-mode" role="group" aria-label="Visualização das etapas da construção">
     <button type="button" data-build-mode="model" aria-pressed="true">Maquete 3D</button>
     <button type="button" data-build-mode="photo" aria-pressed="false">Imagem realista</button>
@@ -46,9 +70,16 @@
     <img src="assets/obra-acabamento.jpg" alt="Fachada com esquadrias e revestimentos, na fase de acabamentos">
     <img src="assets/limiar-fachada.jpg" alt="Casa Limiar concluída, com o hall coberto, terraço e garagem">
    </template>
-   <div class="opening-controls"><div class="orbit-tools" id="construction-orbit" hidden><span>ARRASTE PARA GIRAR 360°</span><div><button data-orbit-view="construction" data-orbit="front">Frente</button><button data-orbit-view="construction" data-orbit="back">Fundos</button><button data-orbit-view="construction" data-orbit="reset">Restaurar vista</button></div></div><div class="view-controls glass"><button id="roof-toggle">Ver suíte de cima</button><span></span><button id="light-toggle" aria-pressed="false">Luz de entardecer</button></div></div>
+   <div class="opening-controls"><div class="orbit-toolbar" id="construction-orbit" role="group" aria-label="Controles da maquete concluída" hidden>
+    <button type="button" data-orbit-view="construction" data-zoom="out" aria-label="Diminuir zoom">−</button>
+    <button type="button" data-orbit-view="construction" data-zoom="in" aria-label="Aumentar zoom">+</button>
+    <button type="button" data-orbit-view="construction" data-orbit="front">Frente</button>
+    <button type="button" data-orbit-view="construction" data-orbit="back">Fundos</button>
+    <button type="button" data-orbit-view="construction" data-orbit="reset">Restaurar vista</button>
+   </div><div class="view-controls glass"><button id="roof-toggle">Ver suíte de cima</button><span></span><button id="light-toggle" aria-pressed="false">Luz de entardecer</button></div></div>
    <div class="stage-nav"><div class="rail" aria-hidden="true"><div id="rail-fill"></div></div><div class="stage-buttons" role="group" aria-label="Escolher uma etapa da construção"><button data-stage="0" aria-current="step"><span>01</span>Planta</button><button data-stage="1"><span>02</span>Fundação</button><button data-stage="2"><span>03</span>Estrutura</button><button data-stage="3"><span>04</span>Paredes</button><button data-stage="4"><span>05</span>Superior</button><button data-stage="5"><span>06</span>Materiais</button><button data-stage="6"><span>07</span>Casa pronta</button></div></div>
    <span class="journey-hint" id="journey-hint">A rolagem constrói. Voltar também faz parte.</span>
+   <p class="journey-hint orbit-help" id="construction-gestures" hidden><span class="touch-gestures">No celular, comece do meio para a esquerda para girar ou fazer pinça. Use a direita para rolar a página.</span><span class="mouse-gestures">Arraste dentro do quadro para girar. Use a roda do mouse ou os botões + e − para dar zoom.</span></p>
   </div>
  </section>
  <section class="intro" aria-labelledby="intro-title"><p class="eyebrow reveal">O MESMO PROJETO. DO COMEÇO AO FIM.</p><h2 class="reveal" id="intro-title">O desenho não desaparece.<br><em>Ele se transforma em casa.</em></h2><p class="intro-note reveal">Cada parede nasceu da mesma planta. Agora explore o resultado completo, da fachada ao jardim.</p></section>
